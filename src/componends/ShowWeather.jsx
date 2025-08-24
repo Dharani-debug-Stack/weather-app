@@ -32,7 +32,7 @@ const Weather = ({ location }) => {
   
   if (!weather) {
     return (
-      <div className='text-gray-500 p-4 md:text-white text-center md:hidden'>
+      <div className='text-gray-500 p-4 md:text-white text-center '>
         <p>Loading weather data...</p>
         <p>Please enter a valid location.</p>
       </div>

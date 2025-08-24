@@ -18,7 +18,7 @@ const Search = ({search,setlocation,location,setSearch}) => {
       </p>
 
       {/* Input Field */}
-    <div className='items-center flex  p-2 outline-none rounded-2xl bg-gray-200 placeholder:text-gray-500 text-black ml-4'>  <input onChange={(e)=>setSearch(e.target.value)}
+    <div className='items-center flex  p-2 outline-none rounded-2xl bg-gray-200 placeholder:text-gray-500 text-black '>  <input onChange={(e)=>setSearch(e.target.value)}
         type="text"
         className='outline-none bg-transparent'
        value={search}
